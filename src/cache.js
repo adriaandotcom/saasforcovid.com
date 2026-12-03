@@ -3615,15 +3615,15 @@ export const services = [
     "Name": "Taskade",
     "Approved": "",
     "Category": "Productivity Tools",
-    "URL": "https://www.taskade.com/",
+    "URL": "https://www.taskade.com/pricing",
     "Description": "Real-time organization and collaboration tool for remote teams.",
-    "Discount": "100% Free. Restrictions removed on Free Plan.",
-    "Does it drive you into a paid account": "Maybe, after 6 months.",
-    "Requirement": "None",
+    "Discount": "30% off the first invoice (code CYBER)",
+    "Does it drive you into a paid account": "Yes, for new subscribers on a yearly plan. Pro is $10 a month billed yearly ($120) before the code.",
+    "Requirement": "New subscribers only. Yearly plans (the $70 minimum also covers Max monthly). Monthly Starter, Pro, and Business do not qualify. Not for Enterprise. Not for a one-time license. 500 uses. Ends December 31, 2026, 11:59 PM Pacific (2027-01-01 08:00 UTC).",
     "Favicon": "",
-    "How to apply (text)": "Automatic",
-    "How to apply (URL or email)": "",
-    "More info URL": "https://www.taskade.com/new"
+    "How to apply (text)": "Choose a yearly plan and type coupon code CYBER on the payment page at checkout.",
+    "How to apply (URL or email)": "https://www.taskade.com/pricing",
+    "More info URL": ""
   },
   {
     "Name": "Foleon",
